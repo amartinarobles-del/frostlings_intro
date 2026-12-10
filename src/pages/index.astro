@@ -1,16 +1,44 @@
 ---
+import "../styles/style.css";
 ---
 
-<html lang="en">
+<html lang="es">
 	<head>
 		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
+		<link rel="icon" type="image/svg+xml" href="simbolo.png" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>Video secreto</title>
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<!-- imagen principal -->
+		<header class="logo">
+			<img src="logo_au.png" alt="Logo Frostlings" />
+		</header>
+
+		<main>
+			<!-- Felicitaciónes -->
+			<section class="presentacion">
+				<h1>¡Felicidades, encontraste un video secreto!</h1>
+
+				<p>
+					Parece que encontraste un video secreto, puedes ver el video
+					que es la intro del au, espero que lo disfrutes.
+				</p>
+
+				<a href="https://youtu.be/G8_MjjIBwW0?si=h3yoclSamvSKXL7F" class="boton">
+					Ver intro
+				</a>
+			</section>
+
+			<!-- personajes principales -->
+			<section class="personajes">
+				<img src="crystal.png" alt="crystal" class="personaje" />
+
+				<img src="ivory.png" alt="Ivory" class="personaje" />
+
+				<img src="frost.png" alt="Personaje 3" class="personaje" />
+			</section>
+		</main>
 	</body>
 </html>

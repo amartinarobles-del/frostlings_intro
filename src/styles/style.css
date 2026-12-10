@@ -1,0 +1,156 @@
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(
+        135deg,
+        #e6f7ff,
+        #9ce0e8
+    );
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    justify-content: center;
+    padding: 25px 15px;
+}
+
+.logo img {
+    width: 350px;
+    max-width: 80%;
+    height: auto;
+}
+
+
+/* PRESENTACIÓN */
+
+.presentacion {
+    background-color: white;
+    width: 80%;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.presentacion h1 {
+    color: #4b9fc5;
+    margin-bottom: 15px;
+}
+
+.presentacion p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+
+/* BOTÓN */
+
+.boton {
+    display: inline-block;
+    background-color: #8bd4ef;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+}
+
+.boton:hover {
+    background-color: #56b8df;
+}
+
+
+/* PERSONAJES */
+
+.personajes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 35px 15px;
+}
+
+.personaje {
+    display: block;
+    width: 25%;
+    max-width: 220px;
+    height: auto;
+
+    opacity: 0;
+    animation:
+        aparecerArriba 1s ease-out forwards,
+        flotar 3s ease-in-out 1s infinite;
+}
+
+.personaje:nth-child(2) {
+    animation-delay: 0.6s, 1.6s;
+}
+
+.personaje:nth-child(3) {
+    animation-delay: 1s, 2s;
+}
+
+/* Aparecer desde abajo */
+@keyframes aparecerArriba {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Flotar suavemente */
+@keyframes flotar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* Version celular */
+@media (max-width:600px) {
+    .logo img {
+        width: 265px;
+    }
+
+    .presentacion {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .presentacion h1 {
+        font-size: 22px;
+    }
+
+    .personajes {
+        gap: 4px;
+        padding: 15px 8px 25px;
+        align-items: flex-end;
+    }
+
+    .personaje {
+        width: 30%;
+        max-width: 130px;
+    }
+}
